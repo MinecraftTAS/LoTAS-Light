@@ -51,6 +51,8 @@ Help translate this mod with [Weblate](https://weblate.minecrafttas.com/projects
   - xnqlb
 - Russian
   - PlayGame1435
+- Spanish
+  - 5ome3ody
 
 ## Setup
 To set up this mod in your IDE, check [CONTRIBUTING.md](https://github.com/MinecraftTAS/LoTAS-Light/blob/develop/CONTRIBUTING.md)

@@ -3,7 +3,11 @@ package com.minecrafttas.lotas_light.command;
 import com.minecrafttas.lotas_light.LoTASLightClient;
 import com.minecrafttas.lotas_light.config.Configuration.ConfigOptions;
 import com.mojang.brigadier.CommandDispatcher;
+//# 26.4
+//$$import net.minecraft.commands.arguments.FloatArgument;
+//# def
 import com.mojang.brigadier.arguments.FloatArgumentType;
+//# end
 import com.mojang.brigadier.context.CommandContext;
 
 import net.minecraft.commands.CommandSourceStack;
@@ -22,7 +26,11 @@ public class LoTASLightCommand {
 				.then(Commands.literal("savestate_showControls")
 						.executes(LoTASLightCommand::showControls))
 				.then(Commands.literal("trc_defaultTickrate")
+						//# 26.4
+//$$						.then(Commands.argument("tickrate", FloatArgument.floatArg(.1f, 60f)).executes(LoTASLightCommand::defaultTickrate)))
+						//# def
 						.then(Commands.argument("tickrate", FloatArgumentType.floatArg(.1f, 60f)).executes(LoTASLightCommand::defaultTickrate)))
+						//# end
 				.then(Commands.literal("trc_tickIndicator")
 						.executes(LoTASLightCommand::tickIndicator))
 				.then(Commands.literal("trc_pauseIndicator")

@@ -10,6 +10,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+//# 26.4
 //# 1.21.1
 //$$import net.minecraft.client.DeltaTracker;
 //# end
@@ -46,7 +47,13 @@ public class MixinPlayerList {
 	//## def
 //$$			GuiGraphics memPose,
 	//## end
-//$$			float deltaTracker, CallbackInfo ci) { //@GraphicsDelta;
+			//## 26.4
+			//## 1.21.1
+//$$			DeltaTracker tickCounter
+			//## def
+//$$			float tickCounter
+			//## end
+//$$			CallbackInfo ci) {
 	//# def
 	@Inject(method = "renderExperienceBar", at = @At("HEAD"))
 	private void onRenderExperienceLevel(GuiGraphics memPose, int deltaTracker, CallbackInfo ci) {

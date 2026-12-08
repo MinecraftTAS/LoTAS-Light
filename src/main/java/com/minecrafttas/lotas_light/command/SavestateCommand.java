@@ -14,8 +14,13 @@ import com.minecrafttas.lotas_light.savestates.SavestateIndexer.Savestate;
 import com.minecrafttas.lotas_light.savestates.gui.SavestateDoneGui;
 import com.minecrafttas.lotas_light.savestates.gui.SavestateGui;
 import com.mojang.brigadier.CommandDispatcher;
+//# 26.4
+//$$import net.minecraft.commands.arguments.IntegerArgument;
+//$$import net.minecraft.commands.arguments.StringArgument;
+//# def
 import com.mojang.brigadier.arguments.IntegerArgumentType;
 import com.mojang.brigadier.arguments.StringArgumentType;
+//# end
 import com.mojang.brigadier.context.CommandContext;
 
 import net.minecraft.ChatFormatting;
@@ -37,6 +42,63 @@ public class SavestateCommand {
 	public static void register(CommandDispatcher<CommandSourceStack> commandDispatcher) {
 		//@formatter:off
 		commandDispatcher
+		//# 26.4
+//$$		.register(Commands.literal("savestate")
+//$$				.executes(SavestateCommand::info)
+//$$				.then(Commands.argument("index", IntegerArgument.integer())
+//$$						.executes(SavestateCommand::infoIndex)
+//$$						.then(Commands.argument("amount", IntegerArgument.integer(0))
+//$$							.executes(SavestateCommand::infoIndexAmount)
+//$$						)
+//$$				)
+//$$				.then(Commands.literal("save")
+//$$						.executes(SavestateCommand::saveNew)
+//$$						.then(Commands.argument("index", IntegerArgument.integer(1))
+//$$								.executes(SavestateCommand::saveIndex)
+//$$								.then(Commands.argument("name", StringArgument.greedyString())
+//$$										.executes(SavestateCommand::saveNameIndex)))
+//$$						.then(Commands.argument("name", StringArgument.greedyString())
+//$$								.executes(SavestateCommand::saveName))
+//$$				)
+//$$				.then(Commands.literal("load")
+//$$						.executes(SavestateCommand::loadRecent)
+//$$						.then(Commands.argument("index", IntegerArgument.integer(0))
+//$$								.executes(SavestateCommand::loadIndex)
+//$$						)
+//$$				)
+//$$				.then(Commands.literal("delete")
+//$$						.then(Commands.argument("index", IntegerArgument.integer(1))
+//$$								.executes(SavestateCommand::delete)
+//$$								.then(Commands.argument("indexTo", IntegerArgument.integer(1))
+//$$										.executes(SavestateCommand::deleteMore)
+//$$										.then(Commands.literal("force").executes(SavestateCommand::deleteDis))
+//$$								)
+//$$						)
+//$$				)
+//$$				.then(Commands.literal("reload")
+//$$						.executes(SavestateCommand::reload)
+//$$				)
+//$$				.then(Commands.literal("rename")
+//$$						.then(Commands.argument("index", IntegerArgument.integer(0))
+//$$								.then(Commands.argument("name", StringArgument.greedyString())
+//$$										.executes(SavestateCommand::rename)
+//$$								)
+//$$						)
+//$$				)
+//$$				.then(Commands.literal("info")
+//$$						.executes(SavestateCommand::info)
+//$$						.then(Commands.argument("index", IntegerArgument.integer(0))
+//$$								.executes(SavestateCommand::infoIndex)
+//$$								.then(Commands.argument("amount", IntegerArgument.integer(0))
+//$$										.executes(SavestateCommand::infoIndexAmount)
+//$$								)
+//$$						)
+//$$						.then(Commands.literal("all")
+//$$								.executes(SavestateCommand::infoAll)
+//$$						)
+//$$				)
+//$$		);
+		//# def
 		.register(Commands.literal("savestate")
 				.executes(SavestateCommand::info)
 				.then(Commands.argument("index", IntegerArgumentType.integer())
@@ -92,6 +154,7 @@ public class SavestateCommand {
 						)
 				)
 		);
+		//# end
 		//@formatter:on
 
 	}

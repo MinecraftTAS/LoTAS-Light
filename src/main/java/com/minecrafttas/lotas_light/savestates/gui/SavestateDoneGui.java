@@ -32,6 +32,10 @@ public class SavestateDoneGui extends SavestateGui {
 		addRenderableWidget(exitButton);
 	}
 
+	//# 26.4
+//$$	@Override
+//$$	public void extractBackground(GuiGraphicsExtractor guiGraphics) {
+//$$	}
 	//# 26.1.2
 //$$	@Override
 //$$	public void extractBackground(GuiGraphicsExtractor guiGraphics, int i, int j, float f) {

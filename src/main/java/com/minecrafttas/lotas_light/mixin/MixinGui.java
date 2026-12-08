@@ -9,6 +9,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import com.minecrafttas.lotas_light.event.HudRenderEffectsCallback;
 import com.minecrafttas.lotas_light.event.HudRenderExperienceCallback;
 
+//# 26.4
 //# 1.21.1
 //$$import net.minecraft.client.DeltaTracker;
 //# end
@@ -44,8 +45,18 @@ public class MixinGui {
 			//## def
 //$$			GuiGraphics guiGraphics,
 			//## end
-//$$			float deltaTracker, CallbackInfo ci) { //@GraphicsDelta;
+			//## 26.4
+			//## 1.21.1
+//$$			DeltaTracker deltaTracker,
+			//## def
+//$$			float deltaTracker,
+			//## end
+//$$			CallbackInfo ci) {
+		//## 26.4
+//$$		HudRenderExperienceCallback.EVENT.invoker().onRenderPre(guiGraphics);
+		//## def
 //$$		HudRenderExperienceCallback.EVENT.invoker().onRenderPre(guiGraphics, deltaTracker);
+		//## end
 //$$	}
 //$$
 	//# def
@@ -67,7 +78,13 @@ public class MixinGui {
 			//## def
 //$$			GuiGraphics guiGraphics,
 			//## end
-//$$			DeltaTracker deltaTracker, CallbackInfo ci) {
+			//## 26.4
+			//## 1.21.1
+//$$			DeltaTracker deltaTracker,
+			//## def
+//$$			float deltaTracker,
+			//## end
+//$$			CallbackInfo ci) {
 //$$
 	//# 1.20.6
 //$$	public void onRenderEffects(GuiGraphics guiGraphics, float deltaTracker, CallbackInfo ci) {
@@ -75,6 +92,10 @@ public class MixinGui {
 	public void onRenderEffects(GuiGraphics guiGraphics, CallbackInfo ci) {
 		float deltaTracker = 0f;
 		//# end
+		//# 26.4
+//$$		HudRenderEffectsCallback.EVENT.invoker().onRenderPre(guiGraphics);
+		//# def
 		HudRenderEffectsCallback.EVENT.invoker().onRenderPre(guiGraphics, deltaTracker);
+		//# end
 	}
 }

@@ -19,9 +19,13 @@ public class SavestateGui extends Screen {
 
 	@Override
 	//# 26.1.2
-//$$	public void extractRenderState(GuiGraphicsExtractor guiGraphics, int i, int j, float f) {
-//$$		super.extractRenderState(guiGraphics, i, j, f);
-//$$
+	//## 26.4
+//$$	public void extractRenderState(GuiGraphicsExtractor guiGraphics) {
+//$$		super.extractRenderState(guiGraphics);
+	//## def
+//$$		public void extractRenderState(GuiGraphicsExtractor guiGraphics, int i, int j, float f) {
+//$$			super.extractRenderState(guiGraphics, i, j, f);
+	//## end
 //$$		guiGraphics.centeredText(font, text, width / 2, 90, 0xFFFFFFFF);
 //$$	}
 	//# def

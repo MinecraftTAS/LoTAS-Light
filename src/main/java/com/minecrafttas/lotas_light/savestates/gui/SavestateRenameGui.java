@@ -92,7 +92,10 @@ public class SavestateRenameGui extends SavestateGui {
 	}
 	//# end
 
-	
+	//# 26.4
+//$$	@Override
+//$$	public void extractBackground(GuiGraphicsExtractor guiGraphics) {
+//$$	}
 	//# 26.1.2
 //$$	@Override
 //$$	public void extractBackground(GuiGraphicsExtractor guiGraphics, int i, int j, float f) {
@@ -146,6 +149,9 @@ public class SavestateRenameGui extends SavestateGui {
 		}
 
 		@Override
+		//# 26.4
+//$$		public void extractWidgetRenderState(GuiGraphicsExtractor guiGraphics) {
+//$$			super.extractWidgetRenderState(guiGraphics);
 		//# 26.1.2
 //$$		public void extractWidgetRenderState(GuiGraphicsExtractor guiGraphics, int i, int j, float f) {
 //$$			super.extractWidgetRenderState(guiGraphics, i, j, f);

@@ -44,17 +44,17 @@ public class MixinPlayerList {
 //$$	private void onRenderExperienceLevel(
 	//## 26.1.2
 //$$			GuiGraphicsExtractor memPose,
-	//## def
+			//## def
 //$$			GuiGraphics memPose,
-	//## end
+			//## end
 			//## 26.4
 			//## 1.21.1
-//$$			DeltaTracker tickCounter
+//$$			DeltaTracker tickCounter,
 			//## def
-//$$			float tickCounter
+//$$			float tickCounter,
 			//## end
 //$$			CallbackInfo ci) {
-	//# def
+		//# def
 	@Inject(method = "renderExperienceBar", at = @At("HEAD"))
 	private void onRenderExperienceLevel(GuiGraphics memPose, int deltaTracker, CallbackInfo ci) {
 		//# end

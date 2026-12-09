@@ -40,7 +40,7 @@ public class MixinGui {
 //$$	@Inject(method = "renderExperienceLevel", at = @At("HEAD"))
 	//## end
 //$$	private void onRenderExperienceLevel(
-			//## 26.1.2
+	//## 26.1.2
 //$$			GuiGraphicsExtractor guiGraphics,
 			//## def
 //$$			GuiGraphics guiGraphics,
@@ -65,7 +65,7 @@ public class MixinGui {
 		HudRenderExperienceCallback.EVENT.invoker().onRenderPre(guiGraphics, deltaTracker);
 	}
 	//# end
-	
+
 	//# 26.1.2
 //$$	@Inject(at = @At(value = "RETURN"), method = "extractEffects")
 	//# def
@@ -73,22 +73,20 @@ public class MixinGui {
 	//# end
 	//# 1.21.1
 //$$	public void onRenderEffects(
-			//## 26.1.2
+	//## 26.1.2
 //$$			GuiGraphicsExtractor guiGraphics,
 			//## def
 //$$			GuiGraphics guiGraphics,
 			//## end
 			//## 26.4
-			//## 1.21.1
-//$$			DeltaTracker deltaTracker,
 			//## def
-//$$			float deltaTracker,
+//$$			DeltaTracker deltaTracker,
 			//## end
 //$$			CallbackInfo ci) {
 //$$
-	//# 1.20.6
+		//# 1.20.6
 //$$	public void onRenderEffects(GuiGraphics guiGraphics, float deltaTracker, CallbackInfo ci) {
-	//# def
+		//# def
 	public void onRenderEffects(GuiGraphics guiGraphics, CallbackInfo ci) {
 		float deltaTracker = 0f;
 		//# end

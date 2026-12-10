@@ -1,4 +1,4 @@
-[![Crowdin](https://badges.crowdin.net/lotas-light/localized.svg)](https://crowdin.com/project/lotas-light)
+[![Translation status](https://weblate.minecrafttas.com/widget/lotas-light/svg-badge.svg?capitalize=1)](https://weblate.minecrafttas.com/engage/lotas-light/)
 # LoTAS-Light
 A very slimmed down version of [LoTAS](https://github.com/MinecraftTAS/LoTAS), in an attempt to make it easily upgradable to newer versions.
 
@@ -21,6 +21,8 @@ Needs Fabric API
 
 ## Translations
 Help translate this mod with [Weblate](https://weblate.minecrafttas.com/projects/lotas-light/main/)
+
+[![Translation status](https://weblate.minecrafttas.com/widget/lotas-light/matrix-auto.svg)](https://weblate.minecrafttas.com/engage/lotas-light/)
 
 ### Contributions
 - Chinese Simplified

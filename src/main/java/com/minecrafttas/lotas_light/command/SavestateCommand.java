@@ -14,7 +14,7 @@ import com.minecrafttas.lotas_light.savestates.SavestateIndexer.Savestate;
 import com.minecrafttas.lotas_light.savestates.gui.SavestateDoneGui;
 import com.minecrafttas.lotas_light.savestates.gui.SavestateGui;
 import com.mojang.brigadier.CommandDispatcher;
-//# 26.4
+//# 26.4.1
 //$$import net.minecraft.commands.arguments.IntegerArgument;
 //$$import net.minecraft.commands.arguments.StringArgument;
 //# def
@@ -42,7 +42,7 @@ public class SavestateCommand {
 	public static void register(CommandDispatcher<CommandSourceStack> commandDispatcher) {
 		//@formatter:off
 		commandDispatcher
-		//# 26.4
+		//# 26.4.1
 //$$		.register(Commands.literal("savestate")
 //$$				.executes(SavestateCommand::info)
 //$$				.then(Commands.argument("index", IntegerArgument.integer())

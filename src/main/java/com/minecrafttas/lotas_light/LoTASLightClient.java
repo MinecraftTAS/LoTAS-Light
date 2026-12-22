@@ -25,7 +25,7 @@ import com.minecrafttas.lotas_light.savestates.gui.SavestateRenameGui;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.minecraft.ChatFormatting;
-//# 26.4
+//# 26.4.1
 //# 1.21.1
 //$$import net.minecraft.client.DeltaTracker;
 //# end
@@ -59,7 +59,7 @@ import net.minecraft.server.level.ServerLevel;
 //$$import net.minecraft.client.KeyMapping;
 //#end
 //# 1.21.3
-//## 26.4
+//## 26.4.1
 //$$import net.minecraft.client.gui.GuiPipeline;
 //## 1.21.8
 //$$import net.minecraft.client.renderer.RenderPipelines;
@@ -262,21 +262,21 @@ public class LoTASLightClient implements ClientModInitializer {
 	}
 
 	private void drawHud(
-			//# 26.4
+			//# 26.4.1
 //$$			GuiGraphicsExtractor context
 			//# 26.1.2
 //$$			GuiGraphicsExtractor context,
 			//# def
 			GuiGraphics context,
 			//# end
-			//# 26.4
+			//# 26.4.1
 			//# 1.21.1
 //$$			DeltaTracker deltaTracker
 			//# def
 			float deltaTracker
 			//# end
 			) { 
-		//# 26.4
+		//# 26.4.1
 //$$		int i = ARGB.colorFromFloat(.2F, 1f, 1f, 1f);
 //$$		context.blit(GuiPipeline.TEXTURED, Identifier.fromNamespaceAndPath("lotaslight", "potion.png"), Minecraft.getInstance().getWindow().getGuiScaledWidth() / 2
 //$$				- 10, Minecraft.getInstance().getWindow().getGuiScaledHeight()
@@ -307,14 +307,14 @@ public class LoTASLightClient implements ClientModInitializer {
 	}
 
 	private void afterDrawEffects(
-			//# 26.4
+			//# 26.4.1
 //$$			GuiGraphicsExtractor context
 			//# 26.1.2
 //$$			GuiGraphicsExtractor context,
 			//# def
 			GuiGraphics context,
 			//# end
-			//# 26.4
+			//# 26.4.1
 			//# 1.21.1
 //$$			DeltaTracker deltaTracker
 			//# def
@@ -379,7 +379,7 @@ public class LoTASLightClient implements ClientModInitializer {
 				break;
 		}
 
-		//# 26.4
+		//# 26.4.1
 //$$		context.blit(GuiPipeline.TEXTURED, streamIcons, x, y, uvCoordinate, uvCoordinate, 16, 16, 16, 64);
 		//# 1.21.8
 //$$		context.blit(RenderPipelines.GUI_TEXTURED, streamIcons, x, y, uvCoordinate, uvCoordinate, 16, 16, 16, 64);

@@ -14,7 +14,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.resources.sounds.SoundInstance;
 import net.minecraft.client.sounds.ChannelAccess.ChannelHandle;
 import net.minecraft.client.sounds.SoundEngine;
-//# 26.4
+//# 26.4.1
 //# def
 import net.minecraft.util.Mth;
 //# end
@@ -36,7 +36,7 @@ public abstract class MixinTickrateChangerAudioPitch implements SoundPitchDuck {
 	public void redosetPitch(SoundInstance soundInstance, CallbackInfoReturnable<Float> ci) {
 		Minecraft mc = Minecraft.getInstance();
 		if (mc.level != null) {
-			//# 26.4
+			//# 26.4.1
 //$$			ci.setReturnValue(Math.clamp(soundInstance.getPitch(), 0.5F, 2.0F) * (mc.level.tickRateManager().tickrate() / 20F));
 			//# def
 			ci.setReturnValue(Mth.clamp(soundInstance.getPitch(), 0.5F, 2.0F) * (mc.level.tickRateManager().tickrate() / 20F));

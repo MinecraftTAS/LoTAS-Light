@@ -19,7 +19,7 @@ public class SavestateGui extends Screen {
 
 	@Override
 	//# 26.1.2
-	//## 26.4
+	//## 26.4.1
 //$$	public void extractRenderState(GuiGraphicsExtractor guiGraphics) {
 //$$		super.extractRenderState(guiGraphics);
 	//## def
